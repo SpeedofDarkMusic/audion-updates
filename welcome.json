@@ -1,4 +1,4 @@
  {
-    "English": "<color=#FF7300>AUDION</color> is currently in Beta\n\nNov 15, 2026 update:\n\n All song levels now have visual states for win, lose, and Orph smash. Spiral ejectors do more damage to player HP for each pass by.",
+    "English": "<color=#FF7300>AUDION</color> is currently in Beta\n\nNov 25, 2026 update:\n\n Bug fix when Warp PWP accidentally forced other PWPs back to player position. Bug fix for Quarantine SFX not triggering. More work to optimize PWP visuals when stacked and close to player position.",
     "Japanese": "<color=#FF7300>AUDION</color>は現在ベータ版です\n\n2026年9月23日、ライブアップデート機能をテスト中です\n\n新しいアップデートはいつでもゲームに配信されます！"
   }

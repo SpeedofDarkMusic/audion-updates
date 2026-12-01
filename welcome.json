@@ -1,4 +1,4 @@
  {
-    "English": "<color=#FF7300>AUDION</color> is currently in Beta\n\nNov 25, 2026 update:\n\n Bug fix when Warp PWP accidentally forced other PWPs back to player position. Bug fix for Quarantine SFX not triggering. More work to optimize PWP visuals when stacked and close to player position.",
+    "English": "<color=#FF7300>AUDION</color> is currently in Beta\n\nDec 1, 2026 update:\n\n Smasher PWP bug fix where visually only 1 Ion got absorbed. Quarantine PWP bug fix to now block Smasher from absorbing Ions. Support for German, Spanish, and French languages.",
     "Japanese": "<color=#FF7300>AUDION</color>は現在ベータ版です\n\n2026年9月23日、ライブアップデート機能をテスト中です\n\n新しいアップデートはいつでもゲームに配信されます！"
   }
